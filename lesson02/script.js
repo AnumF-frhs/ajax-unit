@@ -1,6 +1,8 @@
 //2
 
 //ex of AJAX code in JS
+
+//function 1
 let num1 = 5;
 let num2 = 3;
 function addNumbers () {
@@ -8,18 +10,24 @@ function addNumbers () {
     console.log(sum);
 
 }
-
+//function 2
 function statement () {
 
     console.log("This is a very cool statement.");
 }
 
-function third () {
-    console.log("This is the third function.");
+function greetName () {
+    console.log("Hello, Ashley. C:");
 }
 
-setTimeout(third, 3000);
+setTimeout(greetName, 3000);
 setTimeout(statement, 2000);
 setTimeout(addNumbers, 1000);
 
-//
+/*
+no matter what order the setTimeout calls are made,
+the functions will execute based on their specified delays.
+
+REMEMBER, IT IS NOT TOP TO BOTTOM!!!!!!
+WE ARE TELLING IT TO RUN AT A CERTAIN TIME.
+*/
