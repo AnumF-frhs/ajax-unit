@@ -15,8 +15,9 @@ console.log(myProfile.hobbies[0]);
 console.log(myProfile.favHoliday);
 console.log(myProfile.grade);
 
-
-
+//AJAX updates part of a page without reloading it.
+//synchronous means we are going in order. We have to wait. (i.e ordering mcDonalds food at the place and having to wait)
+//asynchronous means we can do other things while waiting for a task to complete. (i.e. ordering pick-up and doing other tasks while waiting)
 
 
 
