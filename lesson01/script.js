@@ -6,7 +6,9 @@ let myProfile = {
     hobbies: ["writing", "sleeping", "gaming"],
     favHoliday: "Christmas",
     grade: 12,
-    isSenior: true
+    isSenior: true,
+    name: "Anum",
+    age: 17
 };
 
 console.log(myProfile.hobbies[0]);
