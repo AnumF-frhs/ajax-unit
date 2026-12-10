@@ -1,5 +1,7 @@
 //3  
 
+//NOTES:
+
 //built-in JS Object
 //sends a request to a server and receives a response
 //AJAX uses XMLHttpRequest objects to update a page w/o reloading it C:
@@ -45,3 +47,61 @@ let userRequest = new XMLHttpRequest();
 
 
 //setRequestHeader(name, value)
+
+//PROPERTIES:
+//info about requests
+
+//readyState= progress of request, 0-4 (4=done)
+
+//only one we can see are 2 from the console.
+
+
+
+
+// status --> server's answer code (200,404,500)
+//statusText --> status in words, like "OK"
+//responseText --> the data the server sent back as text
+//onload --> a function that runs when the response arrives
+
+// EX:
+
+// console.log(xhr.readyState);
+//keep send at the bottom.
+
+console.log("JS File is Working");
+
+let xhr = new XMLHttpRequest();
+//nothing inside ()
+xhr.open("GET", "data.json"); //if we have a missing file, status code would be 404.
+
+xhr.onload = function () {
+
+    console.log(xhr.status) //in console, it logs 200 :)
+    console.log(xhr.responseText) //logs json info
+}
+xhr.onreadystatechange = function () {
+    console.log(xhr.readyState); //logs 2,3,4 --> we get this info first
+}
+xhr.send();
+
+//nothing will log to the console because there isn't anything 
+
+let dogRequest = new XMLHttpRequest();
+dogRequest.open("GET", "https://dog.ceo/api/breeds/image/random")
+
+dogRequest.onload = function () {
+
+    console.log(dogRequest.status); //in console, it logs 200 :)
+    console.log(dogRequest.responseText); //logs pic of a dog, click the link. it gives a random pic of a dog. when you reload it, you get a different dog.
+}
+
+dogRequest.onreadystatechange = function () {
+    console.log(dogRequest.readyState); //logs 2,3,4
+}
+
+dogRequest.send()
+
+
+
+
+
