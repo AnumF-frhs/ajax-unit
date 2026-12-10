@@ -102,6 +102,18 @@ dogRequest.onreadystatechange = function () {
 dogRequest.send()
 
 
+//EXIT TICKET
+/*
+
+1. let xhr = new XMLHttpRequest();
+
+2. .send()
+
+3. There is a error made by the user, like a syntax error. The code failed.
+
+4. It is a property. You can tell by the number values given to see if it is ready. (0-4).
+*/
+
 
 
 
