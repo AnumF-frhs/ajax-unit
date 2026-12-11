@@ -37,7 +37,7 @@
 //JSON.parse(text); //text = responseText
 //JSON.stringify(object); //object = variable
 
-
+//CLASS PRACTICE EX 1
 let text = '{"name": "Biscuit", "age": 4}'; //string of an object
 let pet = JSON.parse(text);
 console.log(pet.name); //Biscuit
@@ -49,3 +49,14 @@ console.log(text2);
 console.log(text2.name); //undefined
 
 //why parse? because it only works with objects, not text 
+
+//CLASS PRACTICE EX 2
+let text3 = '{"name": "Maya", "grade": 12, "classes": ["Web", "Math"]}';
+//we have an array in this one
+let student = JSON.parse(text3);
+console.log(student.name); //Mata
+console.log(student.grade); //12
+console.log(student.classes[0]); // Web
+console.log(student.classes.length); //2
+
+
