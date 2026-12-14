@@ -21,18 +21,22 @@ profileRequest.send();
 
 //TASK 2
 
-// let playlist = new XMLHttpRequest();
-// playlist.open("GET", "playlist.json");
-// playlist.onload = function () {
+let myPlaylist = new XMLHttpRequest();
+myPlaylist.open("GET", "playlist.json");
+myPlaylist.onload = function () {
 
-//     let mySongs = JSON.parse(playlist.responseText);
-//     console.log("First Song Title: " + playlist.title)
-//     // console.log("Third Song Title: ")
-//     // console.log("Last Song Title: " + playlist.length - 1)
+    let playlist = JSON.parse(myPlaylist.responseText);
+    let sum = playlist[0].minutes + playlist[1].minutes;
+    console.log("Number of Songs: " + playlist.length)
+    console.log("First Song Title: " + `${playlist[0].title}`);
+    console.log("Third Song Title: " + `${playlist[2].artist}`);
+    console.log("Last Song Title: " + `${playlist[playlist.length-1].title}`);
+
+     console.log("Time for Song 1 and 2: " + sum);
    
   
   
 
-// }
+}
 
-// playlist.send();
+myPlaylist.send();
