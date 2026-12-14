@@ -1,0 +1,20 @@
+[
+
+{
+    
+    "title": "Bad Romance", "artist": "Lady Gaga",
+"minutes": 3.5, "explicit": true,
+
+    "title2": "Shake it Off", "artist2": "Taylor Swift",
+"minutes2": 4.5, "explicit2": false ,
+
+     "title3": "No Tears Left to Cry", "artist3": "Ariana Grande",
+"minutes3": 4.3, "explicit3": false, 
+
+ "title4": "Throw Your Mask Away", "artist4": "Lyn",
+"minutes4": 6.5, "explicit4": false
+
+}
+
+
+]
