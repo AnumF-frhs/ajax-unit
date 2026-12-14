@@ -40,3 +40,24 @@ myPlaylist.onload = function () {
 }
 
 myPlaylist.send();
+
+//TASK 5
+//TASK 3
+
+
+// let profileRequest = new XMLHttpRequest();
+// profileRequest.open("GET", "profile.json");
+// profileRequest.onload = function () {
+
+//     let profile = JSON.parse(profileRequest.responseText);
+//     console.log("Name: " + profile.name);
+//     console.log("Grade: " + profile.grade);
+//     console.log("I am a senior: " + profile.isSenior);
+//     console.log("Second favorite food: " + profile.favoriteFoods[1]);
+//     console.log("How many favorite foods: " + profile.favoriteFoods.length);
+  
+  
+
+// }
+
+// profileRequest.send();
