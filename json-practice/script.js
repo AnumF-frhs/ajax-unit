@@ -1,4 +1,4 @@
-//TASK 1:
+//TASK 1
 
 let profileRequest = new XMLHttpRequest();
 profileRequest.open("GET", "profile.json");
@@ -38,6 +38,7 @@ myPlaylist.onload = function () {
   
 
 }
+
 //TASK 5
 
 let newSong = { "title": "Eyes Wide Open","artist": "Sabrina Carpenter","minutes": 4.5};
@@ -48,11 +49,9 @@ myPlaylist.send();
 
 
 
-//TASK 3
-
-
 
 //TASK 3
+
 let myTeam = new XMLHttpRequest();
 myTeam.open("GET", "team.json");
 myTeam.onload = function () {
@@ -75,7 +74,6 @@ myTeam.send();
 
 
 //TASK 4
-
 
 let menuRequest = new XMLHttpRequest();
 menuRequest.open("GET", "menu.json");
