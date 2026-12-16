@@ -95,9 +95,9 @@ menuRequest.onload = function () {
 
 menuRequest.send();
 
-//EXIT TICKET
 
-/*
+
+/* EXIT TICKET
 
 1. JSON.parse() turns responseText into an object you can use.
 2. console.log(team.players[2].position);
