@@ -38,10 +38,42 @@ myPlaylist.onload = function () {
   
 
 }
+//TASK 5
+
+let newSong = { "title": "Eyes Wide Open","artist": "Sabrina Carpenter","minutes": 4.5};
+let newString = JSON.stringify(newSong);
+console.log(JSON.stringify(newSong));
 
 myPlaylist.send();
 
-//TASK 5
+
+
+//TASK 3
+
+
+
+//TASK 3
+let myTeam = new XMLHttpRequest();
+myTeam.open("GET", "team.json");
+myTeam.onload = function () {
+
+    let team = JSON.parse(myTeam.responseText);
+
+    console.log("Team Name: " + team.teamName);
+    console.log("The Coach's Years: " + team.coach.yearsCoaching);
+    console.log("First player's name: " + team.players[0].name);
+    console.log("Third player's position: " + team.players[2].position)
+    console.log("Coach's Name: " + team.coach.name);
+    console.log("Team members: " + team.players.length);
+    console.log("Last player's: " + team.players[3].number);
+
+  
+   
+  
+}
+myTeam.send();
+
+
 //TASK 3
 
 

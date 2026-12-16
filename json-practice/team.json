@@ -1,0 +1,17 @@
+{
+
+"teamName" : "S.E.E.S", "sports" : "Tennis",
+"coach": {"name": "Makoto Yuki", "yearsCoaching": 1},
+"players": [ 
+
+{ "name": "Yukari", "number": 2, 
+"position":"Singles 1" },
+{ "name": "Junpei", "number": 3, 
+"position":"Singles 2" },
+{ "name": "Mitsuru", "number": 1, 
+"position":"Doubles 1" },
+{ "name": "Fuuka", "number": 4, 
+"position":"Doubles 2" }
+
+]
+}
