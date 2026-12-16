@@ -94,3 +94,15 @@ menuRequest.onload = function () {
 }
 
 menuRequest.send();
+
+//EXIT TICKET
+
+/*
+
+1. JSON.parse() turns responseText into an object you can use.
+2. console.log(team.players[2].position);
+3. The status was 404. It means there was an error because
+the file wasn't found. 
+
+
+*/
