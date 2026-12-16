@@ -74,22 +74,25 @@ myTeam.onload = function () {
 myTeam.send();
 
 
-//TASK 3
+//TASK 4
 
 
-// let profileRequest = new XMLHttpRequest();
-// profileRequest.open("GET", "profile.json");
-// profileRequest.onload = function () {
+let menuRequest = new XMLHttpRequest();
+menuRequest.open("GET", "menu.json");
+// menuRequest.open("GET", "menus.json"); //status is 404 (syntax error)
+menuRequest.onload = function () {
 
-//     let profile = JSON.parse(profileRequest.responseText);
-//     console.log("Name: " + profile.name);
-//     console.log("Grade: " + profile.grade);
-//     console.log("I am a senior: " + profile.isSenior);
-//     console.log("Second favorite food: " + profile.favoriteFoods[1]);
-//     console.log("How many favorite foods: " + profile.favoriteFoods.length);
+    let menu = JSON.parse(menuRequest.responseText);
+    console.log(menuRequest.status); //200 :)
+    console.log("Menu Date: " + menu.date + " and " + "How many items: "+  menu.items.length);
+     console.log("Second Menu Item: " + menu.items[1].item);
+     console.log("Price for Pizza and Salad: " + (menu.items[0].price + menu.items[2].price));
+
+ 
+ 
   
   
 
-// }
+}
 
-// profileRequest.send();
+menuRequest.send();
