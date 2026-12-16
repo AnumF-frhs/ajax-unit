@@ -29,7 +29,7 @@ myPlaylist.onload = function () {
     let sum = playlist[0].minutes + playlist[1].minutes;
     console.log("Number of Songs: " + playlist.length)
     console.log("First Song Title: " + `${playlist[0].title}`);
-    console.log("Third Song Title: " + `${playlist[2].artist}`);
+    console.log("Third Song's Artist: " + `${playlist[2].artist}`);
     console.log("Last Song Title: " + `${playlist[playlist.length-1].title}`);
 
      console.log("Time for Song 1 and 2: " + sum);
@@ -63,8 +63,8 @@ myTeam.onload = function () {
     console.log("First player's name: " + team.players[0].name);
     console.log("Third player's position: " + team.players[2].position)
     console.log("Coach's Name: " + team.coach.name);
-    console.log("Team members: " + team.players.length);
-    console.log("Last player's: " + team.players[3].number);
+    console.log("# of team members: " + team.players.length);
+    console.log("Last player's #: " + team.players[3].number);
 
   
    
