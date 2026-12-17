@@ -41,7 +41,7 @@ myPlaylist.onload = function () {
 
 //TASK 5
 
-let newSong = { "title": "Eyes Wide Open","artist": "Sabrina Carpenter","minutes": 4.5};
+let newSong = { "title": "Eyes Wide Open","artist": "Sabrina Carpenter","minutes": 4.5, "explicit": false };
 let newString = JSON.stringify(newSong);
 console.log(JSON.stringify(newSong));
 
